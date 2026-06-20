@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "title": "RMG Tracker — Garment Production Tracking",
+    "description": "QR scan, QC reject, live dashboard — track every bundle from cutting to shipment."
+  },
+  "brand": {
+    "name": "RMG Tracker",
+    "tagline": "Garment Production Tracking"
+  },
+  "nav": {
+    "process": "Process",
+    "features": "Features",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "demo": "Demo",
+    "login": "Log in"
+  },
+  "hero": {
+    "badge": "Built for Bangladesh RMG factories",
+    "title": "Track every bundle — from cutting to shipment",
+    "subtitle": "QR scanning, inline QC, live WIP dashboard, and PDF/Excel reports — all in one place.",
+    "ctaDemo": "View demo",
+    "ctaPricing": "See pricing"
+  },
+  "stats": {
+    "stages": { "value": "9", "label": "Production stages" },
+    "wip": { "value": "Live", "label": "WIP tracking" },
+    "export": { "value": "PDF/Excel", "label": "Report export" },
+    "timezone": { "value": "Asia/Dhaka", "label": "Factory timezone" }
+  },
+  "process": {
+    "title": "Production process",
+    "subtitle": "Understand in 5 simple steps — then explore the 9-stage pipeline",
+    "simpleTitle": "5 simple steps",
+    "simpleSubtitle": "Order to shipment — the full flow at a glance",
+    "pipelineTitle": "9-stage pipeline",
+    "pipelineSubtitle": "Each bundle moves stage by stage via QR scan",
+    "play": "Play animation",
+    "pause": "Pause",
+    "storyTitle": "Scan to report",
+    "storySubtitle": "Floor scan → QC → manager dashboard",
+    "rules": {
+      "qr": "One QR label per fabric bundle",
+      "pass": "Pass scan = moves to next stage",
+      "reject": "Reject = stays at stage, shown in reports",
+      "time": "Reports use Asia/Dhaka factory time"
+    },
+    "simpleSteps": [
+      {
+        "step": 1,
+        "title": "Create Order",
+        "titleEn": "Create Order",
+        "description": "Merchandiser enters buyer PO, style, quantity, and shipment date",
+        "role": "Merchandiser"
+      },
+      {
+        "step": 2,
+        "title": "Print QR Labels",
+        "titleEn": "Print QR Labels",
+        "description": "After cutting → generate bundle codes → print PDF → stick label on each bundle",
+        "role": "Cutting Master"
+      },
+      {
+        "step": 3,
+        "title": "Floor Scan",
+        "titleEn": "Floor Scan",
+        "description": "Operator scans QR at each stage — Pass advances the bundle",
+        "role": "Floor Operator"
+      },
+      {
+        "step": 4,
+        "title": "Inline QC",
+        "titleEn": "QC Check",
+        "description": "QC Inspector records Pass, Reject, or Partial with defect and piece count",
+        "role": "QC Inspector"
+      },
+      {
+        "step": 5,
+        "title": "Pack & Ship",
+        "titleEn": "Pack & Ship",
+        "description": "Finishing and packing scans → shipment → live dashboard and reports",
+        "role": "Finishing Supervisor"
+      }
+    ],
+    "stages": [
+      { "key": "cutting", "title": "Cutting", "titleEn": "Cutting", "description": "Fabric cut and bundles created", "role": "Cutting Master" },
+      { "key": "print_dispatch", "title": "Print Dispatch", "titleEn": "Print Dispatch", "description": "Sent to print section", "role": "Floor Operator" },
+      { "key": "embroidery_dispatch", "title": "Embroidery Dispatch", "titleEn": "Embroidery Dispatch", "description": "Embroidery section", "role": "Floor Operator" },
+      { "key": "washing", "title": "Washing", "titleEn": "Washing", "description": "Washing and processing", "role": "Floor Operator" },
+      { "key": "sewing", "title": "Sewing", "titleEn": "Sewing", "description": "Sewing line production", "role": "Floor Operator" },
+      { "key": "inline_qc", "title": "Inline QC", "titleEn": "Inline QC", "description": "Quality check — Pass/Reject", "role": "QC Inspector" },
+      { "key": "finishing", "title": "Finishing", "titleEn": "Finishing", "description": "Finishing and trimming", "role": "Finishing Supervisor" },
+      { "key": "packed", "title": "Packed", "titleEn": "Packed", "description": "Packed in cartons", "role": "Finishing Supervisor" },
+      { "key": "shipped", "title": "Shipped", "titleEn": "Shipped", "description": "Shipment complete", "role": "Manager" }
+    ],
+    "storyPanels": [
+      {
+        "key": "scanner",
+        "title": "Scanner",
+        "description": "Scan QR → select Pass or Reject → stage recorded"
+      },
+      {
+        "key": "qc",
+        "title": "QC check",
+        "description": "Record defect type and rejected piece count"
+      },
+      {
+        "key": "dashboard",
+        "title": "Dashboard",
+        "description": "Live WIP, rejection reports, order-wise QA"
+      }
+    ]
+  },
+  "features": {
+    "title": "Features",
+    "subtitle": "Everything an RMG factory needs",
+    "items": [
+      { "title": "Order management", "description": "PO, buyer, style, quantity, and shipment date" },
+      { "title": "QR label PDF", "description": "Thousands of QR labels in one PDF download" },
+      { "title": "Mobile scanner", "description": "Camera or manual entry — fast floor scanning" },
+      { "title": "Live dashboard", "description": "WIP, charts, stage breakdown — real-time" },
+      { "title": "Date-wise reports", "description": "Daily and weekly reports in Asia/Dhaka time" },
+      { "title": "PDF/Excel export", "description": "Order-wise QA and status reports" }
+    ]
+  },
+  "roles": {
+    "title": "Who does what",
+    "subtitle": "Clear responsibilities for every factory role",
+    "items": [
+      { "title": "Cutting Master", "description": "Create bundles and print QR labels", "stages": "Cutting" },
+      { "title": "Floor Operator", "description": "Scan at print, embroidery, washing, sewing", "stages": "4 stages" },
+      { "title": "QC Inspector", "description": "Record Pass/Reject and defect types", "stages": "Inline QC" },
+      { "title": "Finishing Supervisor", "description": "Finishing and packing stages", "stages": "Finishing, Packed" },
+      { "title": "Manager", "description": "Dashboard, reports, and shipment", "stages": "All stages" }
+    ]
+  },
+  "pricing": {
+    "title": "Pricing",
+    "subtitle": "Choose a plan that fits your factory size",
+    "monthly": "month",
+    "popular": "Most popular",
+    "cta": "Get started",
+    "tiers": [
+      {
+        "id": "starter",
+        "name": "Starter",
+        "price": "2,999",
+        "description": "Small unit / 1 line",
+        "features": ["Order management", "QR label PDF", "Mobile scanner", "Basic dashboard", "5,000 bundles"]
+      },
+      {
+        "id": "pro",
+        "name": "Professional",
+        "price": "7,999",
+        "description": "Medium factory",
+        "features": ["Everything in Starter", "Date-wise reports", "PDF/Excel export", "Order QA reports", "25,000 bundles"]
+      },
+      {
+        "id": "enterprise",
+        "name": "Enterprise",
+        "price": "19,999",
+        "description": "Multi-line / group",
+        "features": ["Everything in Pro", "Unlimited bundles", "Priority support", "Custom onboarding", "Dedicated assistance"]
+      }
+    ]
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "q": "How do I print QR labels?",
+        "a": "After creating an order, click 'Generate QR Labels' — a PDF downloads. Print and stick one label on each bundle."
+      },
+      {
+        "q": "Does a rejected bundle advance?",
+        "a": "No. Reject or Partial Reject keeps the bundle at the current stage. Rejected pieces appear in reports."
+      },
+      {
+        "q": "How many bundles are supported?",
+        "a": "Starter: 5,000 bundles. Pro: 25,000. Enterprise: unlimited bundle generation."
+      },
+      {
+        "q": "How do I download PDF/Excel reports?",
+        "a": "Go to Reports → select date range → click PDF or Excel on Order QA or Status reports."
+      },
+      {
+        "q": "What timezone do reports use?",
+        "a": "All reports and 'today' filters use Asia/Dhaka (Bangladesh) factory time."
+      },
+      {
+        "q": "Does it work offline?",
+        "a": "Currently requires internet. Offline mode is planned for a future update."
+      }
+    ]
+  },
+  "footer": {
+    "ctaTitle": "Start your demo today",
+    "ctaSubtitle": "Make production tracking simple for your factory",
+    "ctaButton": "Free demo",
+    "copyright": "RMG Tracker — Barnick Labs"
+  }
+}
